@@ -1,6 +1,6 @@
 # Packages for the web app only (used by Streamlit Community Cloud)
 qiskit==2.6.0
-rdkit==2026.9.1
+rdkit==2026.9.2
 scikit-learn==1.9.1
 numpy==2.4.6
 pandas==3.0.6
