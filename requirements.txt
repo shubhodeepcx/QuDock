@@ -7,7 +7,7 @@ qiskit-machine-learning==0.9.1
 qiskit-ibm-runtime==0.50.0
 
 # Chemistry, ML and plotting
-rdkit==2026.9.1
+rdkit==2026.9.2
 scikit-learn==1.9.1
 numpy==2.4.6
 pandas==3.0.6
